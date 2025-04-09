@@ -6,4 +6,5 @@ This wiki serves as a test environment to integration between **GitHub Wiki** an
 
 - [Introduction](Introduction)
 - [National Parks](National-Parks)
-- [Test Cases](Test-Cases)
+- [Dangerous Deserts](Dangerous-Deserts)
+- [Tallest Mountains](Tallest-Mountains)
