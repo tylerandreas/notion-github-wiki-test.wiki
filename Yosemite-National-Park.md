@@ -1,4 +1,4 @@
-#### Yosemite National Park:
+# Yosemite National Park:
 
 - Click **New Page**, title: `Yosemite National Park`
 
