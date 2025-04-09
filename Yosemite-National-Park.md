@@ -1,10 +1,3 @@
-# Yosemite National Park:
-
-- Click **New Page**, title: `Yosemite National Park`
-
-Content:
-
-```markdown
 # Yosemite National Park
 
 - **Location:** California
